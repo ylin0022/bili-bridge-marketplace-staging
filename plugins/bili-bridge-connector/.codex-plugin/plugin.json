@@ -1,0 +1,22 @@
+{
+  "name": "bili-bridge-connector",
+  "version": "0.1.7",
+  "description": "Secure transport connector for scoped Bili Bridge handoffs.",
+  "author": {
+    "name": "Bili Bridge"
+  },
+  "interface": {
+    "displayName": "Bili Bridge Connector",
+    "shortDescription": "Transfer one scoped handoff package with Codex Desktop.",
+    "longDescription": "Connect Codex Desktop to one Bili Bridge handoff at a time for package download and result return.",
+    "developerName": "Bili Bridge",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Remote MCP",
+      "Scoped file transfer"
+    ],
+    "defaultPrompt": "Process the attached Bili Bridge handoff instruction."
+  },
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}
