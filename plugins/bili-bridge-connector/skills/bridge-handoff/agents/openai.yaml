@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bili Bridge Handoff"
+  short_description: "Handle one scoped package with your local Skill."
+  default_prompt: "Use $bridge-handoff to process this Bili Bridge website instruction with my local Skill."
