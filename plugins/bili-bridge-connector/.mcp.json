@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "bili_bridge": {
+      "url": "https://autovideo.net.cn/api/bridge/mcp"
+    }
+  }
+}
